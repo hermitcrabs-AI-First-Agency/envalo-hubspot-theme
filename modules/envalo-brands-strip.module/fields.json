@@ -1,0 +1,8 @@
+[
+  { "name": "title", "label": "Title", "type": "text", "default": "Trusted by high-growth teams" },
+  { "name": "brand_1", "label": "Brand 1", "type": "text", "default": "Acme" },
+  { "name": "brand_2", "label": "Brand 2", "type": "text", "default": "Vertex" },
+  { "name": "brand_3", "label": "Brand 3", "type": "text", "default": "Northstar" },
+  { "name": "brand_4", "label": "Brand 4", "type": "text", "default": "Lumen" },
+  { "name": "brand_5", "label": "Brand 5", "type": "text", "default": "Orbit" }
+]

@@ -1,0 +1,11 @@
+<!--
+  templateType: page
+  isAvailableForNewContent: true
+  label: Envalo - Default Page
+-->
+{% extends "./layouts/base.html" %}
+
+{% block body %}
+  {% dnd_area "page_main_area", class="envalo-page-main", label="Page Main Area" %}
+  {% end_dnd_area %}
+{% endblock body %}

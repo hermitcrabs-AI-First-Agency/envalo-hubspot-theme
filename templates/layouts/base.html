@@ -1,0 +1,22 @@
+<!--
+  templateType: none
+-->
+<!doctype html>
+<html lang="{{ html_lang }}" {{ html_lang_dir }}>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page_meta.html_title }}</title>
+    {{ require_css(get_asset_url("../css/main.css")) }}
+    {{ standard_header_includes }}
+  </head>
+  <body>
+    {% include "../partials/header.html" %}
+    <main>
+      {% block body %}{% endblock body %}
+    </main>
+    {% include "../partials/footer.html" %}
+    {{ require_js(get_asset_url("../js/main.js")) }}
+    {{ standard_footer_includes }}
+  </body>
+</html>

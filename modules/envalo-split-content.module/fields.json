@@ -1,0 +1,8 @@
+[
+  { "name": "title", "label": "Title", "type": "text", "default": "Built for teams that move fast" },
+  { "name": "body", "label": "Body", "type": "richtext", "default": "<p>Use this section for a key product narrative and supporting bullets.</p>" },
+  { "name": "bullet_1", "label": "Bullet 1", "type": "text", "default": "Clear messaging hierarchy" },
+  { "name": "bullet_2", "label": "Bullet 2", "type": "text", "default": "Flexible page composition" },
+  { "name": "bullet_3", "label": "Bullet 3", "type": "text", "default": "Conversion-first layouts" },
+  { "name": "media_placeholder", "label": "Media Placeholder Text", "type": "text", "default": "Product visual goes here" }
+]

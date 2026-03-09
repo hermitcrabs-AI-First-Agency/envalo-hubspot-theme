@@ -1,0 +1,27 @@
+.envalo-feature-grid {
+  padding: 4rem 0;
+}
+
+.envalo-feature-grid__intro {
+  max-width: 65ch;
+  color: var(--envalo-muted);
+}
+
+.envalo-feature-grid__cards {
+  margin-top: 1.5rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.envalo-feature-grid__cards article {
+  padding: 1rem;
+  border: 1px solid var(--envalo-border);
+  border-radius: 0.75rem;
+}
+
+@media (max-width: 767px) {
+  .envalo-feature-grid__cards {
+    grid-template-columns: 1fr;
+  }
+}

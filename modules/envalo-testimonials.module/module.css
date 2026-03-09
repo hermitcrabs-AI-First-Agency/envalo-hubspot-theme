@@ -1,0 +1,29 @@
+.envalo-testimonials {
+  padding: 4rem 0;
+  background: #f8fafc;
+}
+
+.envalo-testimonials__grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.envalo-testimonials blockquote {
+  margin: 0;
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  background: #ffffff;
+  border: 1px solid var(--envalo-border);
+}
+
+.envalo-testimonials cite {
+  color: var(--envalo-muted);
+  font-style: normal;
+}
+
+@media (max-width: 767px) {
+  .envalo-testimonials__grid {
+    grid-template-columns: 1fr;
+  }
+}

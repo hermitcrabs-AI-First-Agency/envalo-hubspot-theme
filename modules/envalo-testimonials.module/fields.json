@@ -1,0 +1,7 @@
+[
+  { "name": "title", "label": "Title", "type": "text", "default": "Loved by growing businesses" },
+  { "name": "quote_1", "label": "Quote 1", "type": "text", "default": "The new site increased demo bookings in the first month." },
+  { "name": "author_1", "label": "Author 1", "type": "text", "default": "A. Patel, Marketing Lead" },
+  { "name": "quote_2", "label": "Quote 2", "type": "text", "default": "Fast to launch and easy for our team to maintain." },
+  { "name": "author_2", "label": "Author 2", "type": "text", "default": "R. Smith, Founder" }
+]

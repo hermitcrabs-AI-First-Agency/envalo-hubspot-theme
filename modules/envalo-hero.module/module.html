@@ -1,0 +1,12 @@
+<section class="envalo-hero">
+  <div class="envalo-container">
+    {% if module.eyebrow %}
+      <p class="envalo-hero__eyebrow">{{ module.eyebrow }}</p>
+    {% endif %}
+    <h1 class="envalo-hero__title">{{ module.heading }}</h1>
+    <div class="envalo-hero__description">{{ module.description }}</div>
+    {% if module.cta_text %}
+      <a href="{{ module.cta_url.href }}" class="envalo-button">{{ module.cta_text }}</a>
+    {% endif %}
+  </div>
+</section>

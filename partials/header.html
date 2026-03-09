@@ -1,0 +1,11 @@
+<header class="envalo-site-header">
+  <div class="envalo-container">
+    <div class="envalo-site-header__inner">
+      <a href="/" class="envalo-site-header__brand">{{ site_settings.company_name|default("Envalo") }}</a>
+      {% module "header_menu"
+        path="@hubspot/menu",
+        label="Header Menu",
+        overrideable=False %}
+    </div>
+  </div>
+</header>

@@ -1,0 +1,21 @@
+.envalo-hero {
+  padding: 5rem 0;
+}
+
+.envalo-hero__eyebrow {
+  margin: 0 0 1rem;
+  color: var(--envalo-primary);
+  font-weight: 600;
+}
+
+.envalo-hero__title {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+}
+
+.envalo-hero__description {
+  max-width: 60ch;
+  margin: 0 0 1.5rem;
+  color: var(--envalo-muted);
+}

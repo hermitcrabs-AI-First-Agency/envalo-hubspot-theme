@@ -1,0 +1,9 @@
+{% set align = module.align|default("left") %}
+<section class="envalo-section-heading envalo-section-heading--{{ align }}">
+  <div class="envalo-container">
+    <h2>{{ module.title }}</h2>
+    {% if module.subtitle %}
+      <div class="envalo-section-heading__subtitle">{{ module.subtitle }}</div>
+    {% endif %}
+  </div>
+</section>

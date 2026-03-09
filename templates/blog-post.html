@@ -1,0 +1,14 @@
+<!--
+  templateType: blog_post
+  isAvailableForNewContent: true
+  label: Envalo - Blog Post
+-->
+{% extends "./layouts/base.html" %}
+
+{% block body %}
+  <article class="envalo-blog-post envalo-container">
+    <h1>{{ content.name }}</h1>
+    <p>{{ content.publish_date|datetimeformat("%B %e, %Y") }}</p>
+    <div>{{ content.post_body }}</div>
+  </article>
+{% endblock body %}

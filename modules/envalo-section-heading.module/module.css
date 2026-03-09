@@ -1,0 +1,16 @@
+.envalo-section-heading {
+  padding: 2rem 0 1rem;
+}
+
+.envalo-section-heading h2 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.5rem, 2.8vw, 2.5rem);
+}
+
+.envalo-section-heading__subtitle {
+  color: var(--envalo-muted);
+}
+
+.envalo-section-heading--center {
+  text-align: center;
+}

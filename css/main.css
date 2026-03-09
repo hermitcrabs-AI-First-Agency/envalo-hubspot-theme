@@ -1,0 +1,37 @@
+:root {
+  --envalo-bg: #ffffff;
+  --envalo-text: #111827;
+  --envalo-muted: #6b7280;
+  --envalo-primary: #2563eb;
+  --envalo-primary-contrast: #ffffff;
+  --envalo-border: #e5e7eb;
+  --envalo-container: 1200px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  color: var(--envalo-text);
+  background: var(--envalo-bg);
+}
+
+.envalo-container {
+  width: min(100% - 2rem, var(--envalo-container));
+  margin-inline: auto;
+}
+
+.envalo-button {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  background: var(--envalo-primary);
+  color: var(--envalo-primary-contrast);
+  font-weight: 600;
+}

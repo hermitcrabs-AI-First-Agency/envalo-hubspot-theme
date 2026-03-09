@@ -1,0 +1,12 @@
+[
+  { "name": "title", "label": "Title", "type": "text", "default": "Simple pricing for any stage" },
+  { "name": "plan_1_name", "label": "Plan 1 Name", "type": "text", "default": "Starter" },
+  { "name": "plan_1_price", "label": "Plan 1 Price", "type": "text", "default": "$49/mo" },
+  { "name": "plan_1_desc", "label": "Plan 1 Description", "type": "text", "default": "For early-stage teams." },
+  { "name": "plan_2_name", "label": "Plan 2 Name", "type": "text", "default": "Growth" },
+  { "name": "plan_2_price", "label": "Plan 2 Price", "type": "text", "default": "$99/mo" },
+  { "name": "plan_2_desc", "label": "Plan 2 Description", "type": "text", "default": "For scaling companies." },
+  { "name": "plan_3_name", "label": "Plan 3 Name", "type": "text", "default": "Scale" },
+  { "name": "plan_3_price", "label": "Plan 3 Price", "type": "text", "default": "Custom" },
+  { "name": "plan_3_desc", "label": "Plan 3 Description", "type": "text", "default": "For advanced needs." }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "eyebrow",
+    "label": "Eyebrow",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Modern SaaS"
+  },
+  {
+    "name": "heading",
+    "label": "Heading",
+    "required": true,
+    "locked": false,
+    "type": "text",
+    "default": "Build your next growth chapter"
+  },
+  {
+    "name": "description",
+    "label": "Description",
+    "required": false,
+    "locked": false,
+    "type": "richtext",
+    "default": "<p>Launch and scale faster with a high-converting website experience.</p>"
+  },
+  {
+    "name": "cta_text",
+    "label": "CTA Text",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Get Started"
+  },
+  {
+    "name": "cta_url",
+    "label": "CTA URL",
+    "required": false,
+    "locked": false,
+    "type": "url",
+    "default": {
+      "url": {
+        "type": "EXTERNAL",
+        "href": "#"
+      }
+    }
+  }
+]

@@ -1,0 +1,10 @@
+[
+  { "name": "title", "label": "Title", "type": "text", "default": "Everything you need to convert" },
+  { "name": "intro", "label": "Intro", "type": "richtext", "default": "<p>Build fast with sections optimized for performance and conversion.</p>" },
+  { "name": "feature_1_title", "label": "Feature 1 Title", "type": "text", "default": "Fast loading" },
+  { "name": "feature_1_text", "label": "Feature 1 Text", "type": "text", "default": "Optimized markup and styling for speed." },
+  { "name": "feature_2_title", "label": "Feature 2 Title", "type": "text", "default": "Easy editing" },
+  { "name": "feature_2_text", "label": "Feature 2 Text", "type": "text", "default": "Update content from HubSpot without code." },
+  { "name": "feature_3_title", "label": "Feature 3 Title", "type": "text", "default": "Modular sections" },
+  { "name": "feature_3_text", "label": "Feature 3 Text", "type": "text", "default": "Mix and match blocks per page." }
+]

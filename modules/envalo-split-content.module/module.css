@@ -1,0 +1,29 @@
+.envalo-split-content {
+  padding: 4rem 0;
+}
+
+.envalo-split-content__grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+}
+
+.envalo-split-content__body {
+  color: var(--envalo-muted);
+}
+
+.envalo-split-content__media {
+  min-height: 240px;
+  display: grid;
+  place-items: center;
+  border: 1px dashed var(--envalo-border);
+  border-radius: 0.75rem;
+  color: var(--envalo-muted);
+}
+
+@media (max-width: 767px) {
+  .envalo-split-content__grid {
+    grid-template-columns: 1fr;
+  }
+}
