@@ -1,0 +1,17 @@
+/*
+  HubSpot marketing emails ignore module.css.
+  Client-facing styles are inlined in module.html so Gmail, Outlook, and Apple Mail keep the layout.
+  These rules only document the invite palette and help local HTML preview.
+*/
+
+.envalo-1517-invite {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  color: #171717;
+}
+
+.envalo-1517-invite a {
+  text-decoration: none;
+}
