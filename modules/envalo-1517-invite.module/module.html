@@ -1,0 +1,134 @@
+{#
+  1517 group invite steps for HubSpot marketing emails.
+  Table layout + inline CSS so Gmail, Apple Mail, and Outlook keep the design.
+  module.css is ignored in email clients; keep visual rules here.
+#}
+{% set heading = module.heading %}
+{% set step_1_title = module.step_1_title %}
+{% set step_1_body = module.step_1_body %}
+{% set email_token = module.email_token %}
+{% set step_1_button_label = module.step_1_button_label %}
+{% set step_1_button_href = module.step_1_button_url.href|default(module.step_1_button_url.url.href)|default("#", true) %}
+{% set step_2_title = module.step_2_title %}
+{% set step_2_body = module.step_2_body %}
+{% set step_3_title = module.step_3_title %}
+{% set step_3_body = module.step_3_body %}
+{% set step_3_emphasis = module.step_3_emphasis %}
+{% set step_3_button_label = module.step_3_button_label %}
+{% set step_3_button_href = module.step_3_button_url.href|default(module.step_3_button_url.url.href)|default("#", true) %}
+
+<table role="presentation" class="envalo-1517-invite" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="width:100%;max-width:600px;margin:0 auto;background-color:#FFFFFF;border-collapse:collapse;">
+  <tr>
+    <td align="left" valign="top" bgcolor="#FFFFFF" style="padding:24px 24px 8px 24px;background-color:#FFFFFF;font-family:Arial,Helvetica,sans-serif;">
+      <p style="margin:0;padding:0;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:24px;font-weight:bold;color:#171717;">{{ heading }}</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" bgcolor="#FFFFFF" style="padding:16px 24px 0 24px;background-color:#FFFFFF;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;border-collapse:collapse;">
+        <tr>
+          <td height="1" bgcolor="#E5E5E2" style="height:1px;line-height:1px;font-size:1px;background-color:#E5E5E2;">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  {# Step 1 #}
+  <tr>
+    <td align="left" valign="top" bgcolor="#FFFFFF" style="padding:20px 24px 0 24px;background-color:#FFFFFF;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;border-collapse:collapse;">
+        <tr>
+          <td width="30" valign="top" style="width:30px;padding:0 16px 0 0;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+              <tr>
+                <td align="center" valign="middle" width="30" height="30" bgcolor="#F6E7E7" style="width:30px;height:30px;background-color:#F6E7E7;border-radius:15px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:30px;font-weight:bold;color:#B5222B;">1</td>
+              </tr>
+            </table>
+          </td>
+          <td valign="top" style="padding:0;">
+            <p style="margin:0 0 8px 0;padding:0;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;font-weight:bold;color:#171717;">{{ step_1_title }}</p>
+            <p style="margin:0;padding:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;font-weight:normal;color:#171717;">{{ step_1_body }} <strong style="font-weight:bold;color:#171717;">{{ email_token }}</strong>.</p>
+            {% if step_1_button_label %}
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:16px 0 0 0;border-collapse:separate;">
+                <tr>
+                  <td align="center" bgcolor="#B5222B" style="background-color:#B5222B;border-radius:4px;">
+                    <a href="{{ step_1_button_href }}" target="_blank" style="display:inline-block;padding:13px 20px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:18px;font-weight:bold;color:#FFFFFF;text-decoration:none;border-radius:4px;">{{ step_1_button_label }}</a>
+                  </td>
+                </tr>
+              </table>
+            {% endif %}
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" bgcolor="#FFFFFF" style="padding:20px 24px 0 24px;background-color:#FFFFFF;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;border-collapse:collapse;">
+        <tr>
+          <td height="1" bgcolor="#E5E5E2" style="height:1px;line-height:1px;font-size:1px;background-color:#E5E5E2;">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  {# Step 2 #}
+  <tr>
+    <td align="left" valign="top" bgcolor="#FFFFFF" style="padding:20px 24px 0 24px;background-color:#FFFFFF;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;border-collapse:collapse;">
+        <tr>
+          <td width="30" valign="top" style="width:30px;padding:0 16px 0 0;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+              <tr>
+                <td align="center" valign="middle" width="30" height="30" bgcolor="#F6E7E7" style="width:30px;height:30px;background-color:#F6E7E7;border-radius:15px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:30px;font-weight:bold;color:#B5222B;">2</td>
+              </tr>
+            </table>
+          </td>
+          <td valign="top" style="padding:0;">
+            <p style="margin:0 0 8px 0;padding:0;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;font-weight:bold;color:#171717;">{{ step_2_title }}</p>
+            <p style="margin:0;padding:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;font-weight:normal;color:#171717;">{{ step_2_body }}</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td align="left" valign="top" bgcolor="#FFFFFF" style="padding:20px 24px 0 24px;background-color:#FFFFFF;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;border-collapse:collapse;">
+        <tr>
+          <td height="1" bgcolor="#E5E5E2" style="height:1px;line-height:1px;font-size:1px;background-color:#E5E5E2;">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  {# Step 3 #}
+  <tr>
+    <td align="left" valign="top" bgcolor="#FFFFFF" style="padding:20px 24px 24px 24px;background-color:#FFFFFF;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;border-collapse:collapse;">
+        <tr>
+          <td width="30" valign="top" style="width:30px;padding:0 16px 0 0;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+              <tr>
+                <td align="center" valign="middle" width="30" height="30" bgcolor="#F6E7E7" style="width:30px;height:30px;background-color:#F6E7E7;border-radius:15px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:30px;font-weight:bold;color:#B5222B;">3</td>
+              </tr>
+            </table>
+          </td>
+          <td valign="top" style="padding:0;">
+            <p style="margin:0 0 8px 0;padding:0;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;font-weight:bold;color:#171717;">{{ step_3_title }}</p>
+            <p style="margin:0;padding:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;font-weight:normal;color:#171717;">{{ step_3_body }}{% if step_3_emphasis %} <strong style="font-weight:bold;color:#171717;">{{ step_3_emphasis }}</strong>{% endif %}</p>
+            {% if step_3_button_label %}
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:16px 0 0 0;border-collapse:separate;">
+                <tr>
+                  <td align="center" bgcolor="#FFFFFF" style="background-color:#FFFFFF;border:2px solid #B5222B;border-radius:4px;">
+                    <a href="{{ step_3_button_href }}" target="_blank" style="display:inline-block;padding:11px 18px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:18px;font-weight:bold;color:#B5222B;text-decoration:none;border-radius:4px;">{{ step_3_button_label }}</a>
+                  </td>
+                </tr>
+              </table>
+            {% endif %}
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>

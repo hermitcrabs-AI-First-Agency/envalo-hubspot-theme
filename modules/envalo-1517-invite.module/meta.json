@@ -1,0 +1,8 @@
+{
+  "global": false,
+  "content_types": ["EMAIL"],
+  "is_available_for_new_content": true,
+  "label": "Envalo 1517 Invite",
+  "inline_help_text": "Three-step 1517 group invite block for marketing emails. Keep the email token as a HubSpot personalization token so each recipient sees their own address.",
+  "categories": ["text", "forms_and_buttons"]
+}

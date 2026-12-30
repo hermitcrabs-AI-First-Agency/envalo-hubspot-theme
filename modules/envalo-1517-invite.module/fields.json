@@ -1,0 +1,120 @@
+[
+  {
+    "name": "heading",
+    "label": "Heading",
+    "required": true,
+    "locked": false,
+    "type": "text",
+    "default": "To join, you need a free 1517 account."
+  },
+  {
+    "name": "step_1_title",
+    "label": "Step 1 title",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Create your account."
+  },
+  {
+    "name": "step_1_body",
+    "label": "Step 1 copy",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Use this email address:",
+    "help_text": "Shown before the email token. The token is appended in bold."
+  },
+  {
+    "name": "email_token",
+    "label": "Email token",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "{{ contact.email }}",
+    "help_text": "HubSpot personalization token rendered in step 1. Keep the double curly braces so each recipient sees their own address."
+  },
+  {
+    "name": "step_1_button_label",
+    "label": "Step 1 button label",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Create your free account"
+  },
+  {
+    "name": "step_1_button_url",
+    "label": "Step 1 button link",
+    "required": false,
+    "locked": false,
+    "supported_types": ["EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS"],
+    "type": "url",
+    "default": {
+      "content_id": null,
+      "href": "#",
+      "type": "EXTERNAL"
+    }
+  },
+  {
+    "name": "step_2_title",
+    "label": "Step 2 title",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Set your password."
+  },
+  {
+    "name": "step_2_body",
+    "label": "Step 2 copy",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "We'll email you a link."
+  },
+  {
+    "name": "step_3_title",
+    "label": "Step 3 title",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Join the group."
+  },
+  {
+    "name": "step_3_body",
+    "label": "Step 3 copy",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Open your invitation, sign in and click",
+    "help_text": "Shown before the bold step 3 emphasis phrase."
+  },
+  {
+    "name": "step_3_emphasis",
+    "label": "Step 3 emphasis",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Join the group",
+    "help_text": "Bold phrase at the end of the step 3 sentence."
+  },
+  {
+    "name": "step_3_button_label",
+    "label": "Step 3 button label",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Open your invitation"
+  },
+  {
+    "name": "step_3_button_url",
+    "label": "Step 3 button link",
+    "required": false,
+    "locked": false,
+    "supported_types": ["EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS"],
+    "type": "url",
+    "default": {
+      "content_id": null,
+      "href": "#",
+      "type": "EXTERNAL"
+    }
+  }
+]
